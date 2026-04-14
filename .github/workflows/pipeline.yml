@@ -1,6 +1,4 @@
 # TODO: implement your pipeline here
-lint → validate → deploy
-
 name: Portfolio Pipeline
 
 on:
